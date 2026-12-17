@@ -48,11 +48,11 @@ Auto Start　支持随 TouchDesigner 工程自动启用中文辅助，无需每�
 
     4.    需要英文时点击 恢复英文（卸载或替换插件前请先恢复）
   
-<img src="https://raw.githubusercontent.com/lonalisly-stack/TD-Lingua-CN/main/img/1.jpg" width="800">
+<img src="https://raw.githubusercontent.com/lonalisly-stack/TD-Lingua-CN/main/img/1-1.jpg" width="800">
 
 ### 菜单栏：
 
-<img src="https://raw.githubusercontent.com/lonalisly-stack/TD-Lingua-CN/main/img/2.png" width="800">
+<img src="https://raw.githubusercontent.com/lonalisly-stack/TD-Lingua-CN/main/img/2-2.png" width="800">
 
 ### OP面板：
 
