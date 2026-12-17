@@ -52,7 +52,7 @@ Auto Start　支持随 TouchDesigner 工程自动启用中文辅助，无需每�
 
 ### 菜单栏：
 
-<img src="https://raw.githubusercontent.com/lonalisly-stack/TD-Lingua-CN/main/img/2-2.png" width="800">
+<img src="https://raw.githubusercontent.com/lonalisly-stack/TD-Lingua-CN/main/img/2-2.jpg" width="800">
 
 ### OP面板：
 
