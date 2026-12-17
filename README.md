@@ -5,7 +5,7 @@ TouchDesigner Chinese Localization Plugin/Touchdesigner全局中文汉化插件
 <br>
  
 
-TD Lingua CN - TouchDesigner 全局中文界面辅助插件
+TDX Lingua CN - TouchDesigner 全局中文界面辅助插件
 
 <br>
 <br>
